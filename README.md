@@ -36,7 +36,7 @@
 
 ## ⚡ Overview
 
-Personal developer portfolio showcasing my work across **asynchronous Python bots, custom servers, backend systems, and developer tools**. Designed with a clean dark aesthetic, fast static delivery, and direct links to live repositories and demos.
+Personal developer portfolio showcasing my work across **asynchronous Python bots, custom servers, backend systems, and developer tools**. Designed with fast static delivery, and direct links to live repositories and demos.
 
 ### Key Highlights
 - **Focused Engineering Showcase:** Highlights backend architecture, Discord bot engines, CLI/TUI utilities, and systems projects.
@@ -49,7 +49,7 @@ Personal developer portfolio showcasing my work across **asynchronous Python bot
 
 | Category | Technologies |
 | :--- | :--- |
-| **Frontend** | React, TypeScript, Tailwind CSS *(adjust if using HTML/CSS/JS)* |
+| **Frontend** | React, TypeScript, Tailwind CSS |
 | **Build & Tooling** | Vite, npm / Bun |
 | **Hosting** | GitHub Pages (`iTsukiyomi.github.io/portfolio`) |
 
